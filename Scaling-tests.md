@@ -7,6 +7,7 @@ Experiments were run on ECMWF with the barbados-space-time settings. Number of L
 * les walltime,
 * set gcm tendencies,
 * gcm walltime 2 - second half-step of gcm.
+
 All calculated times except les walltime were averaged over 5 timesteps. For the last one the fastest and slowest les were selected for the plot.
 
 [[images/sp_coupler_scaling.jpg | width = 500px]]
